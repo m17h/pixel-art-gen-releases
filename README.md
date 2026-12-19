@@ -6,7 +6,7 @@ This repository holds the installers and the update feed. The app's source is pr
 
 ## Download
 
-**[Download Pixel Art Gen for Windows](https://github.com/m17h/pixel-art-gen-releases/releases/latest/download/Pixel-Art-Gen-Setup-0.1.0.exe)** (version 0.1.0, 64-bit)
+**[Download Pixel Art Gen for Windows](https://github.com/m17h/pixel-art-gen-releases/releases/download/v0.1.0/Pixel-Art-Gen-Setup-0.1.0.exe)** (version 0.1.0, 64-bit)
 
 Or see [all releases](https://github.com/m17h/pixel-art-gen-releases/releases).
 
